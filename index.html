@@ -6,6 +6,50 @@
 <title>Chef Restaurant Mediterranean Grill</title>
 
 <style>
+
+
+/* Category Headers */
+h3 {
+  color: #3a5a40;
+  font-size: 26px;
+  margin-top: 50px;
+  margin-bottom: 15px;
+  border-left: 6px solid #a3b18a;
+  padding-left: 12px;
+  font-weight: 700;
+}
+
+/* Category Button Bar */
+.category-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 30px;
+  padding: 10px 0;
+}
+
+.category-buttons button {
+  background-color: #3a5a40;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.category-buttons button:hover {
+  background-color: #2e4833;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
 body {
 margin: 0;
 font-family: 'Segoe UI', Arial, sans-serif;
@@ -116,25 +160,129 @@ padding: 20px;
 </div>
 
 <section id="menu">
-<h2>Our Menu</h2>
+  <h2>Our Menu</h2>
 
-<div class="menu-item">
-<span>Chicken Shawarma Plate</span>
-<span>$13.99</span>
-</div>
-<div class="menu-item">
-<span>Beef & Lamb Gyro</span>
-<span>$14.99</span>
-</div>
-<div class="menu-item">
-<span>Falafel Sandwich</span>
-<span>$10.99</span>
-</div>
-<div class="menu-item">
-<span>Hummus & Pita</span>
-<span>$6.99</span>
-</div>
+  <!-- CATEGORY BUTTONS -->
+  <div class="category-buttons">
+    <button onclick="location.href='#appetizers'">Appetizers</button>
+    <button onclick="location.href='#soups'">Soups</button>
+    <button onclick="location.href='#family'">Family Trays</button>
+    <button onclick="location.href='#sandwiches'">Sandwiches</button>
+    <button onclick="location.href='#entrees'">Entrées</button>
+    <button onclick="location.href='#seafood'">Seafood</button>
+    <button onclick="location.href='#vegetarian'">Vegetarian</button>
+    <button onclick="location.href='#sides'">Sides</button>
+    <button onclick="location.href='#desserts'">Desserts</button>
+    <button onclick="location.href='#beverages'">Beverages</button>
+  </div>
+
+  <!-- APPETIZERS -->
+  <h3 id="appetizers">Appetizers</h3>
+  <div class="menu-item"><span>Hannah Hommous with Pine Nuts</span><span>$9.99+</span></div>
+  <div class="menu-item"><span>Hommous — Chickpeas with tahini sauce</span><span>$8.99+</span></div>
+  <div class="menu-item"><span>Baba Ghanouge — Eggplant mashed with tahini</span><span>$9.99+</span></div>
+  <div class="menu-item"><span>Meat Pie</span><span>$10.99</span></div>
+  <div class="menu-item"><span>Fried Kibbe — Lamb & onions in cracked wheat</span><span>$13.99</span></div>
+  <div class="menu-item"><span>House Maza — Tabbouli, hommous, baba ghanouge, grape leaves, falafel, vegetables</span><span>$18.99+</span></div>
+
+  <!-- SOUPS -->
+  <h3 id="soups">Soups</h3>
+  <div class="menu-item"><span>Lentil Soup</span><span>$5.99+</span></div>
+  <div class="menu-item"><span>Chicken Lemon Soup</span><span>$4.99+</span></div>
+
+  <!-- FAMILY VALUE TRAYS -->
+  <h3 id="family">Family Value Trays</h3>
+  <div class="menu-item"><span>Combination for 2 — Kabob, tawook, kafta, chicken shawarma, salad, rice, garlic sauce</span><span>$59.99+</span></div>
+  <div class="menu-item"><span>Combination for 4 — Kabob, tawook, kafta, shawarma, falafel, fattoush, rice, garlic sauce</span><span>$89.99+</span></div>
+  <div class="menu-item"><span>Family Banquet — Kabob, tawook, kafta, shawarma, falafel, fattoush, rice, garlic sauce</span><span>$185.99+</span></div>
+
+  <!-- SANDWICHES -->
+  <h3 id="sandwiches">Sandwiches on Pita Bread</h3>
+  <div class="menu-item"><span>Lamb Gyro Sandwich</span><span>$9.24+</span></div>
+  <div class="menu-item"><span>Beef Gyro Sandwich</span><span>$9.24+</span></div>
+  <div class="menu-item"><span>Chicken Gyro Sandwich</span><span>$9.24+</span></div>
+  <div class="menu-item"><span>Meat Shawarma Sandwich — Marinated meat</span><span>$9.24+</span></div>
+  <div class="menu-item"><span>Sujuk Sandwich</span><span>$9.24+</span></div>
+  <div class="menu-item"><span>Shish Kafta Sandwich — Lamb, parsley, onions</span><span>$9.24+</span></div>
+  <div class="menu-item"><span>Falafel Sandwich — Vegetarian patty, tahini sauce</span><span>$9.24+</span></div>
+  <div class="menu-item"><span>Fried Kibbe Sandwich</span><span>$9.24+</span></div>
+  <div class="menu-item"><span>Grape Leaves Meat Sandwich</span><span>$9.24+</span></div>
+  <div class="menu-item"><span>Grape Leaves Vegetable Sandwich</span><span>$9.24+</span></div>
+  <div class="menu-item"><span>Chicken Shawarma Sandwich — Marinated chicken</span><span>$9.24+</span></div>
+  <div class="menu-item"><span>Shish Tawook Sandwich — Grilled chicken breast</span><span>$9.24+</span></div>
+  <div class="menu-item"><span>Hommous & Tabbouli Sandwich</span><span>$9.24+</span></div>
+  <div class="menu-item"><span>Grilled Chicken Sandwich</span><span>$9.24+</span></div>
+  <div class="menu-item"><span>Chicken, Hommous, & Tabbouli Sandwich</span><span>$9.24+</span></div>
+  <div class="menu-item"><span>Chicken Kafta Sandwich</span><span>$9.24+</span></div>
+  <div class="menu-item"><span>Chef Meat Hamburger Sandwich</span><span>$9.24+</span></div>
+  <div class="menu-item"><span>Cauliflower Sandwich</span><span>$9.24+</span></div>
+
+  <!-- MAIN ENTRÉES -->
+  <h3 id="entrees">Main Entrées</h3>
+  <div class="menu-item"><span>Lamb Chops — Char-broiled loin chops, rice</span><span>$36.99+</span></div>
+  <div class="menu-item"><span>Shish Kafta — Ground lamb, parsley, onions, side</span><span>$20.99+</span></div>
+  <div class="menu-item"><span>Shish Kabob — Lamb or beef tenderloin, side</span><span>$23.99+</span></div>
+  <div class="menu-item"><span>Meat Shawarma — Garlic sauce, side</span><span>$20.99+</span></div>
+  <div class="menu-item"><span>Mixed Shawarma — Beef & chicken, side</span><span>$22.99+</span></div>
+  <div class="menu-item"><span>Meat Gallaya — Tomatoes, onions, peppers, rice, side</span><span>$21.99+</span></div>
+  <div class="menu-item"><span>Mixed Grill — Kabob, tawook, kafta, side</span><span>$26.99+</span></div>
+  <div class="menu-item"><span>Chicken Shawarma — Garlic sauce, side</span><span>$19.99+</span></div>
+  <div class="menu-item"><span>Shish Tawook — Grilled chicken breast, garlic sauce, side</span><span>$19.99+</span></div>
+  <div class="menu-item"><span>Chicken Gallaya — Tomatoes, onions, peppers, rice</span><span>$20.99+</span></div>
+  <div class="menu-item"><span>Chicken Breast — Char-broiled, side</span><span>$19.99+</span></div>
+  <div class="menu-item"><span>Stuffed Lamb — Brown rice, lamb pieces, side</span><span>$20.99+</span></div>
+  <div class="menu-item"><span>Hommous with Meat Shawarma — Side</span><span>$22.99+</span></div>
+  <div class="menu-item"><span>Hommous with Chicken Shawarma — Side</span><span>$22.99+</span></div>
+  <div class="menu-item"><span>Steak with Garlic & Cilantro — Lemon, garlic, cilantro, side</span><span>$24.99+</span></div>
+  <div class="menu-item"><span>Chicken with Garlic & Cilantro — Lemon, garlic, cilantro, side</span><span>$24.99+</span></div>
+  <div class="menu-item"><span>Chicken Kafta — Ground chicken, onions, parsley, side</span><span>$20.99+</span></div>
+  <div class="menu-item"><span>Half Roasted Chicken — Side</span><span>$20.99+</span></div>
+  <div class="menu-item"><span>Chicken Wings — 6 pieces, 2 sides</span><span>$19.99+</span></div>
+
+  <!-- SEAFOOD -->
+  <h3 id="seafood">Seafood</h3>
+  <div class="menu-item"><span>Whitefish — Spicy or regular, 2 sides</span><span>$18.99</span></div>
+  <div class="menu-item"><span>Shrimp Cilantro — Lemon, garlic, cilantro, 2 sides</span><span>$23.99</span></div>
+  <div class="menu-item"><span>Golden Shrimp Basket — 2 sides</span><span>$16.99</span></div>
+  <div class="menu-item"><span>Shrimp Gallaya — 2 sides</span><span>$23.25</span></div>
+  <div class="menu-item"><span>Grilled Salmon — 2 sides</span><span>$23.25</span></div>
+
+  <!-- VEGETARIAN -->
+  <h3 id="vegetarian">Vegetarian</h3>
+  <div class="menu-item"><span>Falafel Plate — 6 patties, tahini, 2 sides</span><span>$18.99</span></div>
+  <div class="menu-item"><span>Maujadara — Lentils, olive oil, side</span><span>$18.99</span></div>
+  <div class="menu-item"><span>Foul Mudamas — Fava beans, garlic, lemon, 2 sides</span><span>$18.99</span></div>
+  <div class="menu-item"><span>Vegetarian Gallaya — Tomatoes, onions, peppers, 2 sides</span><span>$18.99</span></div>
+  <div class="menu-item"><span>Moussaka — Eggplant, tomatoes, onions, peppers, garlic, 2 sides</span><span>$18.99</span></div>
+
+  <!-- SIDES -->
+  <h3 id="sides">Sides</h3>
+  <div class="menu-item"><span>Side of Rice</span><span>$8.99+</span></div>
+  <div class="menu-item"><span>Feta Cheese — With olives & tomato</span><span>$11.99</span></div>
+  <div class="menu-item"><span>Grape Leaves</span><span>$10.99+</span></div>
+  <div class="menu-item"><span>Garlic Bowl</span><span>$10.99</span></div>
+  <div class="menu-item"><span>Falafel</span><span>$9.99+</span></div>
+  <div class="menu-item"><span>French Fries</span><span>$7.99+</span></div>
+
+  <!-- DESSERTS -->
+  <h3 id="desserts">Desserts</h3>
+  <div class="menu-item"><span>Rice Pudding</span><span>$6.24</span></div>
+  <div class="menu-item"><span>Baklava</span><span>$6.24</span></div>
+  <div class="menu-item"><span>Carrot Cake</span><span>$5.88</span></div>
+  <div class="menu-item"><span>Chef's Cake</span><span>$5.88</span></div>
+
+  <!-- BEVERAGES -->
+  <h3 id="beverages">Beverages</h3>
+  <div class="menu-item"><span>Coffee</span><span>$2.99</span></div>
+  <div class="menu-item"><span>Hot Tea</span><span>$2.99</span></div>
+  <div class="menu-item"><span>Iced Tea</span><span>$2.99</span></div>
+  <div class="menu-item"><span>Milk</span><span>$2.99</span></div>
+  <div class="menu-item"><span>Soft Drink</span><span>$1.99</span></div>
+  <div class="menu-item"><span>Arabic Tea</span><span>$3.55</span></div>
+  <div class="menu-item"><span>Turkish Coffee Pot</span><span>$4.99+</span></div>
+
 </section>
+
 
 <section id="order">
 <h2>Order Online</h2>
